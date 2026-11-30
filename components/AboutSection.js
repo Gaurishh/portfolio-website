@@ -53,15 +53,11 @@ const AboutSection = () => {
                                     <User className="text-blue-400" /> About Me
                                 </h3>
                                 <p>
-                                    I consider myself to be someone with a very strong bias for action. During my years at <strong>NIT Delhi</strong>, I've spent a lot of time building to solve real world problems, indulging in competitive programming, and exploring various CS domains through self-directed coursework.
+                                    I consider myself to be someone with a very strong bias for action. During my years at <strong>NIT Delhi</strong>, I've spent time building to solve real world problems, indulging in competitive programming, and exploring various CS domains through self-directed coursework.
                                 </p>
 
                                 <p>
-                                    In general, I believe in working very hard and most importantly - have fun doing that!
-                                </p>
-                
-                                <p>
-                                    Currently, I&apos;m focused on architecting with LLMs, automating everyday work, designing robust backend systems and creating impactful applications.
+                                    Currently, I&apos;m focused on architecting LLM-based systems and harnesses, automating everyday work, and creating impactful applications.
                                 </p>
                                 <p>
                                     When I&apos;m not working, you&apos;ll usually find me listening to music, learning something new or spending time with friends/family.
